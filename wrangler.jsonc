@@ -1,0 +1,14 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "daftar",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "site",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    // Le Worker passe d'abord pour les pages (aperçu des liens, sitemap) ; les fichiers statiques sont servis directement.
+    "run_worker_first": ["/*", "!/*.js", "!/*.css", "!/*.json", "!/*.webmanifest", "!/*.png", "!/*.jpg", "!/icons/*", "!/vendor/*", "!/.well-known/*"]
+  },
+  "observability": { "enabled": true }
+}

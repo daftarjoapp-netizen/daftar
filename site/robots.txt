@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /*?track=
+Disallow: /*?driver=
+Sitemap: https://daftar-jo.netlify.app/sitemap.xml
